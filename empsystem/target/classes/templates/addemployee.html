@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Add Employee | EMP System</title>
+	<link rel="stylesheet" th:href="@{/css/style.css}">
+</head>
+<body>
+	<main class="page">
+		<div th:insert="~{navbar :: navbar}"></div>
+		<section class="content-card">
+			<h1>Add Employee</h1>
+			<form class="employee-form" action="/addemployee" method="post">
+				<label for="empid">Employee ID</label>
+				<input type="text" id="empid" name="empid">
+				<label for="empname">Name</label>
+				<input type="text" id="empname" name="empname">
+				<label for="empdept">Employee Department</label>
+				<input type="text" id="empdept" name="empdept">
+				<input class="button" type="submit" value="Add Employee">
+			</form>
+		</section>
+	</main>
+</body>
+</html>

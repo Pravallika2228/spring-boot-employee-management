@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Update Employee | EMP System</title>
+	<link rel="stylesheet" th:href="@{/css/style.css}">
+</head>
+<body>
+	<main class="page">
+		<div th:insert="~{navbar :: navbar}"></div>
+		<section class="content-card">
+			<h1>Update Employee</h1>
+			<form class="employee-form" action="/updateemployee" method="post">
+				<label for="empid">Employee ID</label>
+				<input type="text" id="empid" name="empid" th:value="${employee.empid}" readonly>
+				<label for="empname">Name</label>
+				<input type="text" id="empname" name="empname" th:value="${employee.empname}">
+				<label for="empdept">Employee Department</label>
+				<input type="text" id="empdept" name="empdept" th:value="${employee.empdept}">
+				<input class="button" type="submit" value="Update Employee">
+			</form>
+		</section>
+	</main>
+</body>
+</html>
