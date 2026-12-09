@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Search Employee | EMP System</title>
+    <link rel="stylesheet" th:href="@{/css/style.css}">
+
+</head>
+<body>
+    <main class="page">
+        <div th:insert="~{navbar :: navbar}"></div>
+
+        <section class="content-card">
+            <h1>Search Employee by ID</h1>
+
+            <form class="employee-form" action="/searchById" method="get">
+                <label for="id">Employee ID</label>
+                <input type="number" id="id" name="id" min="1" required>
+                <input class="button" type="submit" value="Search">
+            </form>
+
+            <div th:if="${employee != null}">
+                <h2>Employee Details</h2>
+                <p><strong>ID:</strong> <span th:text="${employee.empid}"></span></p>
+                <p><strong>Name:</strong> <span th:text="${employee.empname}"></span></p>
+                <p><strong>Department:</strong> <span th:text="${employee.empdept}"></span></p>
+            </div>
+
+            <p th:if="${notFound}">No employee found with that ID.</p>
+        </section>
+    </main>
+</body>
+</html>
