@@ -125,6 +125,43 @@ h1 {
 	font-weight: 600;
 }
 
+.employee-actions {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 0.5rem;
+}
+
+.action-link {
+	display: inline-block;
+	padding: 0.45rem 0.75rem;
+	border-radius: 0.4rem;
+	color: #fff;
+	font-size: 0.9rem;
+	font-weight: 600;
+	text-decoration: none;
+}
+
+.action-link:focus-visible {
+	outline: 3px solid rgb(40 102 155 / 30%);
+	outline-offset: 2px;
+}
+
+.action-link-delete {
+	background: #b42318;
+}
+
+.action-link-delete:hover {
+	background: #912018;
+}
+
+.action-link-update {
+	background: #173b63;
+}
+
+.action-link-update:hover {
+	background: #285982;
+}
+
 @media (max-width: 540px) {
 	.page {
 		width: min(100% - 1rem, 960px);

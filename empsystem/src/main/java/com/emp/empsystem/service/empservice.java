@@ -1,5 +1,7 @@
 package com.emp.empsystem.service;
 
+import java.util.Optional;
+
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Service;
 
@@ -19,6 +21,10 @@ public class empservice {
 	//View employee
 	public Iterable<Employee> viewEmployee() {
 		return empRepo.findAll();
+	}
+	//Find employee by ID
+	public Optional<Employee> findEmployeeById(long id) {
+		return empRepo.findById(id);
 	}
 	//Delete employee
 	public String deleteEmployee(long id) {

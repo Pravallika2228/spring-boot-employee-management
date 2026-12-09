@@ -26,9 +26,9 @@
 							<td th:text="${employee.empid}"></td>
 							<td th:text="${employee.empname}"></td>
 							<td th:text="${employee.empdept}"></td>
-							<td>
-							<a th:href="@{/deleteemployee/{empid}(empid=${employee.empid})}" class="action-link">Delete</a>
-							<a th:href="@{/updateemployee/{empid}(empid=${employee.empid})}" class="action-link">Update</a>
+							<td class="employee-actions">
+							<a th:href="@{/deleteemployee/{empid}(empid=${employee.empid})}" class="action-link action-link-delete">Delete</a>
+							<a th:href="@{/updateemployee/{empid}(empid=${employee.empid})}" class="action-link action-link-update">Update</a>
 							</td>
 						</tr>
 					</tbody>
